@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080c14">
+  <meta name="description" content="The tools I reach for when a system needs a clearer API, faster data access, or reliable work outside the request.">
+  <link rel="canonical" href="https://amupouya.org/pages/toolbox.html">
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="stylesheet" href="../static/css/styles.css?v=night-2">
+  <link rel="stylesheet" href="../static/css/pages.css?v=night-2">
+  <script src="../scripts/main.js?v=night-2" defer></script>
+  <title>Engineering toolbox | Pouya Sadeghi</title>
+</head>
+<body id="top" class="editorial violet-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="../index.html" aria-label="Amu Pouya, home">
+        <img src="../static/images/mark.webp" width="32" height="32" alt="">
+        <span>AMU<span class="brand-accent">POUYA</span><small>.ORG</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="navigation" aria-expanded="false" hidden>Menu</button>
+      <ul class="nav-links" id="navigation">
+        <li><a href="../index.html#work">Work</a></li>
+        <li><a href="../index.html#archive">Project index</a></li>
+        <li><a href="./">Pages</a></li>
+        <li><a href="../resume.html">Résumé</a></li>
+        <li><a class="nav-contact" href="../index.html#contact">Contact <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="editorial-head">
+      <div class="editorial-grid shell has-cover">
+        <div>
+          <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="../index.html">Home</a><span aria-hidden="true">/</span>
+            <a href="./">Pages</a><span aria-hidden="true">/</span><span aria-current="page">FIELD NOTES</span>
+          </nav>
+          <p class="eyebrow index-label"><span>FIELD NOTES</span> / AMUPOUYA.ORG</p>
+          <h1>Engineering toolbox<span>.</span></h1>
+          <p class="editorial-lead">The tools I reach for when a system needs a clearer API, faster data access, or reliable work outside the request.</p>
+        </div>
+      <figure class="editorial-cover">
+        <img src="../static/images/open-source-bench.webp" width="800" height="520" alt="Circuit board and mechanical keyboard on a violet-lit workbench" fetchpriority="high">
+        <figcaption>THE WORKBENCH / CONCEPT PHOTOGRAPHY</figcaption>
+      </figure>
+      </div>
+    </div>
+    <div class="shell editorial-body">
+      <aside class="editorial-aside">
+        <p class="eyebrow">RELATED WORK</p>
+        <ul>
+          <li><a class="inline-link" href="papiliovpn.html">PapilioVPN <span aria-hidden="true">↗</span></a></li>
+          <li><a class="inline-link" href="downloader.html">Papilio Downloader <span aria-hidden="true">↗</span></a></li>
+          <li><a class="inline-link" href="auryx.html">Auryx Commerce <span aria-hidden="true">↗</span></a></li>
+          <li><a class="inline-link" href="../index.html#goldis-work">Goldis projects <span aria-hidden="true">↗</span></a></li>
+          <li><a class="inline-link" href="../index.html#open-work">Open-source tools <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </aside>
+      <div class="editorial-prose">
+        <section aria-labelledby="api-heading">
+          <p class="eyebrow">01 / APPLICATIONS</p>
+          <h2 id="api-heading">Python and Go where they fit</h2>
+          <p>Python, FastAPI, and Litestar are my usual starting point for business APIs and integrations. I use Papilio and Dishka where modules and dependency boundaries need to stay explicit. On the NewGoldis Price API, I work in Go on collecting prices and delivering live updates.</p>
+        </section>
+        <section aria-labelledby="data-heading">
+          <p class="eyebrow">02 / PERSISTENCE AND SEARCH</p>
+          <h2 id="data-heading">Keep writes and reads honest</h2>
+          <p>PostgreSQL is my default for transactional data, with SQLAlchemy and Alembic on Python projects. Redis is useful for short-lived state and coordination. I use Elasticsearch when search queries need their own representation rather than forcing them into the transactional model.</p>
+        </section>
+        <section aria-labelledby="tasks-heading">
+          <p class="eyebrow">03 / ASYNC WORK</p>
+          <h2 id="tasks-heading">Plan for timeouts and restarts</h2>
+          <p>Papilio Tasks, Taskiq, and Celery cover different job lifecycles. RabbitMQ and NATS JetStream appear in the systems I’ve worked on. The choice depends on how work should be delivered, retried, and observed.</p>
+        </section>
+        <section aria-labelledby="runtime-heading">
+          <p class="eyebrow">04 / RUNTIME</p>
+          <h2 id="runtime-heading">Make it inspectable</h2>
+          <p>Linux, Docker, Git, and repeatable tests are the everyday toolkit. For experiments closer to the machine, I work with C, Rust, SDL2, or Julia.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>© <span id="year">2026</span> Pouya Sadeghi <span class="footer-divider">/</span> TEHRAN, IR</p>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>

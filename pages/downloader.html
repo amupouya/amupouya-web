@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080c14">
+  <meta name="description" content="A self-hosted Telegram bot for searching supported media sources, tracking downloads, and receiving files in chat.">
+  <link rel="canonical" href="https://amupouya.org/pages/downloader.html">
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="stylesheet" href="../static/css/styles.css?v=night-2">
+  <link rel="stylesheet" href="../static/css/pages.css?v=night-2">
+  <script src="../scripts/main.js?v=night-2" defer></script>
+  <title>Papilio Downloader | Pouya Sadeghi</title>
+</head>
+<body id="top" class="editorial violet-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="../index.html" aria-label="Amu Pouya, home">
+        <img src="../static/images/mark.webp" width="32" height="32" alt="">
+        <span>AMU<span class="brand-accent">POUYA</span><small>.ORG</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="navigation" aria-expanded="false" hidden>Menu</button>
+      <ul class="nav-links" id="navigation">
+        <li><a href="../index.html#work">Work</a></li>
+        <li><a href="../index.html#archive">Project index</a></li>
+        <li><a href="./">Pages</a></li>
+        <li><a href="../resume.html">Résumé</a></li>
+        <li><a class="nav-contact" href="../index.html#contact">Contact <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="editorial-head">
+      <div class="editorial-grid shell has-cover">
+        <div>
+          <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="../index.html">Home</a><span aria-hidden="true">/</span>
+            <a href="./">Pages</a><span aria-hidden="true">/</span><span aria-current="page">ACTIVE PROJECT</span>
+          </nav>
+          <p class="eyebrow index-label"><span>ACTIVE PROJECT</span> / AMUPOUYA.ORG</p>
+          <h1>Papilio Downloader<span>.</span></h1>
+          <p class="editorial-lead">A self-hosted Telegram bot for searching supported media sources, tracking downloads, and receiving files in chat.</p>
+        </div>
+      <figure class="editorial-cover">
+        <img src="../static/images/papilio-downloader.webp" width="800" height="520" alt="A field recorder and metal media drive lit by violet LEDs" fetchpriority="high">
+        <figcaption>PAPILIO DOWNLOADER / CONCEPT PHOTOGRAPHY</figcaption>
+      </figure>
+      </div>
+    </div>
+    <div class="shell editorial-body">
+      <aside class="editorial-aside">
+        <p class="eyebrow">PROJECT STATUS</p>
+        <dl>
+          <div><dt>Category</dt><dd>Independent software</dd></div>
+          <div><dt>Release</dt><dd>Open-source release coming soon</dd></div>
+          <div><dt>Core stack</dt><dd>Papilio · PostgreSQL · NATS JetStream · Vue</dd></div>
+        </dl>
+      </aside>
+      <div class="editorial-prose">
+        <section aria-labelledby="chat-heading">
+          <p class="eyebrow">01 / TELEGRAM</p>
+          <h2 id="chat-heading">Search, track, and receive media in chat</h2>
+          <p>The self-hosted bot lets people submit supported media links, search sources that support discovery, track download progress, and receive the resulting files in Telegram.</p>
+        </section>
+        <section aria-labelledby="pipeline-heading">
+          <p class="eyebrow">02 / BACKEND</p>
+          <h2 id="pipeline-heading">Keep downloads outside the request path</h2>
+          <dl class="editorial-rows">
+            <div><dt>API and bot</dt><dd>Python, Papilio, FastAPI, and aiogram handle the API and Telegram interaction.</dd></div>
+            <div><dt>Work queue</dt><dd>PostgreSQL records download and delivery state. A transactional outbox and NATS JetStream dispatch work to background workers.</dd></div>
+            <div><dt>Delivery</dt><dd>Confirmed sends count toward usage. An unconfirmed send is kept separate so the bot doesn’t automatically deliver the same media twice.</dd></div>
+          </dl>
+        </section>
+        <section aria-labelledby="admin-heading">
+          <p class="eyebrow">03 / OPERATIONS</p>
+          <h2 id="admin-heading">A separate admin workspace</h2>
+          <p>The Vue and TypeScript admin app manages bots and webhook status, queues downloads, and shows usage and confirmed delivery statistics. It supports both Persian and English layouts.</p>
+        </section>
+        <a class="inline-link" href="../index.html#independent-work">Back to independent projects <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>© <span id="year">2026</span> Pouya Sadeghi <span class="footer-divider">/</span> TEHRAN, IR</p>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>

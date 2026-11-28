@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080c14">
+  <meta name="description" content="A VPN management platform with a Go runtime on each Linux host, a Python control plane, and tools for operators.">
+  <link rel="canonical" href="https://amupouya.org/pages/papiliovpn.html">
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="stylesheet" href="../static/css/styles.css?v=night-2">
+  <link rel="stylesheet" href="../static/css/pages.css?v=night-2">
+  <script src="../scripts/main.js?v=night-2" defer></script>
+  <title>PapilioVPN | Pouya Sadeghi</title>
+</head>
+<body id="top" class="editorial cyan-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="../index.html" aria-label="Amu Pouya, home">
+        <img src="../static/images/mark.webp" width="32" height="32" alt="">
+        <span>AMU<span class="brand-accent">POUYA</span><small>.ORG</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="navigation" aria-expanded="false" hidden>Menu</button>
+      <ul class="nav-links" id="navigation">
+        <li><a href="../index.html#work">Work</a></li>
+        <li><a href="../index.html#archive">Project index</a></li>
+        <li><a href="./">Pages</a></li>
+        <li><a href="../resume.html">Résumé</a></li>
+        <li><a class="nav-contact" href="../index.html#contact">Contact <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="editorial-head">
+      <div class="editorial-grid shell has-cover">
+        <div>
+          <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="../index.html">Home</a><span aria-hidden="true">/</span>
+            <a href="./">Pages</a><span aria-hidden="true">/</span><span aria-current="page">ACTIVE PROJECT</span>
+          </nav>
+          <p class="eyebrow index-label"><span>ACTIVE PROJECT</span> / AMUPOUYA.ORG</p>
+          <h1>PapilioVPN<span>.</span></h1>
+          <p class="editorial-lead">A VPN management platform with a Go runtime on each Linux host, a Python control plane, and tools for operators.</p>
+        </div>
+      <figure class="editorial-cover">
+        <img src="../static/images/papiliovpn-rack.webp" width="800" height="520" alt="Network hardware in a steel rack lit by cyan status lights" fetchpriority="high">
+        <figcaption>PAPILIOVPN / CONCEPT PHOTOGRAPHY</figcaption>
+      </figure>
+      </div>
+    </div>
+    <div class="shell editorial-body">
+      <aside class="editorial-aside">
+        <p class="eyebrow">PROJECT STATUS</p>
+        <dl>
+          <div><dt>Category</dt><dd>Independent infrastructure</dd></div>
+          <div><dt>Focus</dt><dd>Active development</dd></div>
+          <div><dt>Core stack</dt><dd>Go · Python · gRPC · Linux</dd></div>
+        </dl>
+        <a class="inline-link" href="https://github.com/PapilioVPN">PapilioVPN on GitHub <span aria-hidden="true">↗</span></a>
+      </aside>
+      <div class="editorial-prose">
+        <section aria-labelledby="runtime-heading">
+          <p class="eyebrow">01 / RUNTIME</p>
+          <h2 id="runtime-heading">Node runs the engines</h2>
+          <p><a class="inline-link" href="https://github.com/PapilioVPN/node">PapilioVPN Node</a> is a Go service that manages Xray, WireGuard, OpenVPN, and Hysteria 2 on Linux. Its HTTP and gRPC interfaces expose engine lifecycle controls and observability, including traffic, live logs, and host metrics.</p>
+        </section>
+        <section aria-labelledby="control-heading">
+          <p class="eyebrow">02 / CONTROL PLANE</p>
+          <h2 id="control-heading">Core API and operator panel</h2>
+          <dl class="editorial-rows">
+            <div><dt><a class="inline-link" href="https://github.com/PapilioVPN/core-api">Core API</a></dt><dd>Central Python API for operator access, roles and permissions, node management, and system health. Built with Papilio, PostgreSQL, and Redis.</dd></div>
+            <div><dt><a class="inline-link" href="https://github.com/PapilioVPN/panel">Panel</a></dt><dd>Vue and TypeScript workspace for platform management and monitoring. In development.</dd></div>
+          </dl>
+        </section>
+        <section aria-labelledby="integration-heading">
+          <p class="eyebrow">03 / INTEGRATIONS</p>
+          <h2 id="integration-heading">Shared libraries and operator tooling</h2>
+          <dl class="editorial-rows">
+            <div><dt>Service bridges</dt><dd><a class="inline-link" href="https://github.com/PapilioVPN/go-bridge">Go Bridge</a> and <a class="inline-link" href="https://github.com/PapilioVPN/py-bridge">Python Bridge</a> connect services over HTTP, gRPC, and message brokers. The Go side also provides a typed Node client.</dd></div>
+            <div><dt><a class="inline-link" href="https://github.com/PapilioVPN/papilio-vpn">Installer</a></dt><dd>Setup tooling for selected PapilioVPN components. In development.</dd></div>
+            <div><dt><a class="inline-link" href="https://github.com/PapilioVPN/tg-bot-manager">Telegram Bot Manager</a></dt><dd>Service for managing the platform’s Telegram bot integrations. In development.</dd></div>
+            <div><dt>Mobile Payment</dt><dd>Early Android companion for transfer operations. The current prototype only checks local SMS delivery.</dd></div>
+          </dl>
+        </section>
+        <a class="inline-link" href="../index.html#independent-work">Back to independent projects <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>© <span id="year">2026</span> Pouya Sadeghi <span class="footer-divider">/</span> TEHRAN, IR</p>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>

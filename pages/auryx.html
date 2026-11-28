@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080c14">
+  <meta name="description" content="A Goldis gold-commerce project completed and handed over to Zargartav for Talamala (طلاملا).">
+  <link rel="canonical" href="https://amupouya.org/pages/auryx.html">
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="stylesheet" href="../static/css/styles.css?v=night-2">
+  <link rel="stylesheet" href="../static/css/pages.css?v=night-2">
+  <script src="../scripts/main.js?v=night-2" defer></script>
+  <title>Auryx Commerce | Pouya Sadeghi</title>
+</head>
+<body id="top" class="editorial gold-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="../index.html" aria-label="Amu Pouya, home">
+        <img src="../static/images/mark.webp" width="32" height="32" alt="">
+        <span>AMU<span class="brand-accent">POUYA</span><small>.ORG</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="navigation" aria-expanded="false" hidden>Menu</button>
+      <ul class="nav-links" id="navigation">
+        <li><a href="../index.html#work">Work</a></li>
+        <li><a href="../index.html#archive">Project index</a></li>
+        <li><a href="./">Pages</a></li>
+        <li><a href="../resume.html">Résumé</a></li>
+        <li><a class="nav-contact" href="../index.html#contact">Contact <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="editorial-head">
+      <div class="editorial-grid shell has-cover">
+        <div>
+          <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="../index.html">Home</a><span aria-hidden="true">/</span>
+            <a href="./">Pages</a><span aria-hidden="true">/</span><span aria-current="page">CASE STUDY</span>
+          </nav>
+          <p class="eyebrow index-label"><span>CASE STUDY</span> / AMUPOUYA.ORG</p>
+          <h1>Auryx Commerce<span>.</span></h1>
+          <p class="editorial-lead">A Goldis gold-commerce project completed and handed over to Zargartav for Talamala (<span lang="fa" dir="rtl">طلاملا</span>).</p>
+        </div>
+      <figure class="editorial-cover">
+        <img src="../static/images/auryx-gold.webp" width="800" height="520" alt="Gold bullion against a dark vault backdrop" fetchpriority="high">
+        <figcaption>AURYX / CONCEPT PHOTOGRAPHY</figcaption>
+      </figure>
+      </div>
+    </div>
+    <div class="shell editorial-body">
+      <aside class="editorial-aside">
+        <p class="eyebrow">DELIVERY RECORD</p>
+        <dl>
+          <div><dt>Status</dt><dd>Completed · handed over</dd></div>
+          <div><dt>Company</dt><dd>Goldis</dd></div>
+          <div><dt>Handoff to</dt><dd>Zargartav</dd></div>
+          <div><dt>Product</dt><dd>Talamala · <span lang="fa" dir="rtl">طلاملا</span></dd></div>
+          <div><dt>Scope shown here</dt><dd>Backend architecture</dd></div>
+        </dl>
+        <a class="inline-link" href="https://talamala.ir/">Visit Talamala <span aria-hidden="true">↗</span></a>
+      </aside>
+      <div class="editorial-prose">
+        <section aria-labelledby="build-heading">
+          <p class="eyebrow">01 / THE BUILD</p>
+          <h2 id="build-heading">A modular core for commerce</h2>
+          <p>At Goldis, I built the Auryx commerce backend around Papilio. Catalog and business features live in separate Python modules, while FastAPI handles the HTTP boundary and SQLAlchemy handles persistence. Alembic manages database changes.</p>
+        </section>
+        <section aria-labelledby="boundary-heading">
+          <p class="eyebrow">02 / SYSTEM BOUNDARIES</p>
+          <h2 id="boundary-heading">Separate requests, jobs, and search</h2>
+          <dl class="editorial-rows">
+            <div><dt>Business API</dt><dd>Python, Papilio, FastAPI, SQLAlchemy, Alembic, PostgreSQL</dd></div>
+            <div><dt>Background workflows</dt><dd>Papilio Tasks for scheduled work, Redis for coordination, and RabbitMQ for messaging.</dd></div>
+            <div><dt>Search</dt><dd>Elasticsearch as a separate search layer from the transactional data store.</dd></div>
+          </dl>
+        </section>
+        <section aria-labelledby="handoff-heading">
+          <p class="eyebrow">03 / HANDOFF</p>
+          <h2 id="handoff-heading">Delivered to Zargartav</h2>
+          <p>I completed the project at Goldis and handed it over to Zargartav for Talamala. This case study documents the Auryx backend at handoff.</p>
+        </section>
+        <a class="inline-link" href="../index.html#goldis-work">Back to Goldis projects <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>© <span id="year">2026</span> Pouya Sadeghi <span class="footer-divider">/</span> TEHRAN, IR</p>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
